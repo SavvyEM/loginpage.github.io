@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<title>Sign In / Sign Up — HTML · CSS · JavaScript</title>
+<defs><linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#101827"/><stop offset="1" stop-color="#152c3f"/></linearGradient><linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="294" y2="221"><stop stop-color="#c9afff"/><stop offset="1" stop-color="#849dff"/></linearGradient></defs>
+<rect width="1200" height="280" rx="22" fill="url(#bg)"/>
+<g font-family="Verdana,Arial,sans-serif"><text x="59" y="77" font-size="24" letter-spacing="5" fill="#c9afff">SAVVYEM</text><text x="55" y="157" font-size="62" font-weight="700" letter-spacing="-2" fill="#f4f7ff">Sign In / Sign Up</text><text x="59" y="218" font-size="26" fill="#c1d1e7">HTML · CSS · JavaScript</text></g>
+<g transform="translate(808 23)" color="#c9afff" fill="none" stroke="url(#ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="31" y="24" width="268" height="185" rx="18"/><circle cx="107" cy="94" r="22"/><path d="M67 157q40 -65 80 0 M175 81h91 M175 112h91 M175 150h50"/><rect x="162" y="137" width="81" height="26" rx="13"/></g></svg>
